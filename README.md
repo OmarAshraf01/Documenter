@@ -43,7 +43,7 @@ Before analysing, the CLI starts Docker Desktop if it is not running, then creat
 
 ## How it works
 
-Five projects, wired through Microsoft dependency injection.
+Six projects, wired through Microsoft dependency injection: the WinForms app, the CLI, Core, Models, Services and the test project.
 
 - `StreamingCodeAnalyzer` walks the files, skips `node_modules`, `.git`, `bin`, `obj`, `packages` and similar, ignores files over 10MB, and asks the model about up to four files at a time.
 - `EnhancedRagService` adds context to a prompt. If a file name appears as a whole word in the code being explained, it prepends the first 1500 characters of that file, up to three files. It is file-name matching, not embeddings and not a vector store.
